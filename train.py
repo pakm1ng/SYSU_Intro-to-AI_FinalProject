@@ -12,7 +12,7 @@ else:
     device = torch.device("cpu")
 print(f"当前使用的计算设备: {device}")
 
-DATA_DIR = r"C:\Users\Ming\Desktop\大学\人工智能导论\大作业\dataset"
+DATA_DIR = r""              # 此处输入本地存放训练集的路径
 NUM_CLASSES = 5             # 选择的品牌数量
 BATCH_SIZE = 32             # 每次喂给 AI 多少张照片
 NUM_EPOCHS = 10             # 总共复习多少遍
