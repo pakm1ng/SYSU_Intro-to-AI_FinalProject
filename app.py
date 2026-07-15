@@ -17,7 +17,7 @@ device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 # ==========================================
 # 2. 读取你的精确绝对路径
 # ==========================================
-MODEL_PATH = r"C:\Users\Ming\Desktop\大学\人工智能导论\best_logo_model.pth"
+MODEL_PATH = r""                       #此处写入.pth文件的路径
 
 print("正在加载Logo识别模型...")
 model = models.resnet50(weights=None)  # 不加载预训练权重，用自己的
